@@ -30,7 +30,7 @@ namespace Products.Repository.Base
 
         public async Task UpdateAsync(T entity)
         {
-            _dbSet.Update(entity);
+           _dbSet.Update(entity);
         }
 
         public async Task DeleteAsync(int id)

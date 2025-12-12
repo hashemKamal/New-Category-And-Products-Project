@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="ProductsCRUD.http" />
+    <None Remove="Products.http" />
   </ItemGroup>
 
   <ItemGroup>
